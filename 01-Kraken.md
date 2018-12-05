@@ -182,3 +182,15 @@ invertebrate/
     ├── names.dmp
     └── nodes.dmp
 </pre>
+
+
+Downloading genomes using `ncbi-genome-download`
+
+<pre>
+ncbi-genome-download -l complete -F fasta -v invertebrate
+</pre>
+
+unzip
+<pre>
+find ./ -name "*.fna.gz" -exec gunzip -v {} \;
+</pre>
